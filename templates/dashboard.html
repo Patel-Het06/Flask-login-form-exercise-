@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="jumbotron">
+    <h2>Welcome <strong>{{ current_user.first_name|title }}</strong></h2>
+
+    <p>My profile</p>
+    <table>
+        <tr>
+            <td>id: {{current_user.id}}</td>
+        </tr>
+        <tr>
+            <td>First Name:</td>
+            <td>{{current_user.first_name|title}}</td>
+        </tr>
+
+        <tr>
+            <td>Last Name:</td>
+            <td>{{current_user.last_name|title}}</td>
+        </tr>
+
+        <tr>
+            <td>Mobile NO.:</td>
+            <td>{{current_user.mobile}}</td>
+        </tr>
+
+        <tr>
+            <td>Email:</td>
+            <td>{{current_user.email}}</td>
+        </tr>
+    </table>
+</div>
+{% endblock %}
